@@ -1,0 +1,9 @@
+BAYMAK RALLY 0.5.1
+
+Музыка «Башҡорттар бейей (Атай һәм ҡыҙ)» из предоставленного MP3. Звуки и голос Ерсұлтана подготовлены через ElevenLabs.
+
+ДАННЫЕ И ЛИЦЕНЗИИ
+Дороги, здания, вода: (c) OpenStreetMap contributors, ODbL 1.0, openstreetmap.org/copyright
+Рельеф: Terrain Tiles, Mapzen (SRTM и др.)
+Текстуры, небо, камни, растения: Poly Haven, CC0. Животные: Quaternius, CC0.
+Шрифты Russo One и Golos Text: SIL OFL 1.1. Three.js: MIT, текст прилагается.
